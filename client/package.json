@@ -4,11 +4,11 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "node initiate && vite",
     "preview": "vite preview",
-    "start": "node build/server.js",
+    "start": "node initiate && node build/server.js",
     "formate": "prettier . --write .",
-    "build": "vite build"
+    "build": "node initiate && vite build"
   },
   "dependencies": {
     "react": "^18.2.0",
